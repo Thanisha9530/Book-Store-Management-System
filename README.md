@@ -48,6 +48,6 @@ The notebook's database setup commands are written for Google Colab's Linux envi
 - The current application stores user account passwords in plaintext. It is not suitable for real user accounts or production deployment. Password hashing and stronger authentication should be implemented before real-world use.
 - Use sample/test data only.
 
-## Project background
+## Project overview and documentation
 
-Completed as a school-level academic project in 2024.
+Built a Python and MySQL bookstore management system (2024) implementing relational schema design, user authentication, and end-to-end CRUD operations across inventory, sales history, and staff records.
