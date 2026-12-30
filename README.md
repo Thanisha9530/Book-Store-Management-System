@@ -1,6 +1,6 @@
 # Book Store Management System
 
-A menu-driven console application built with **Python** and **MySQL** to demonstrate basic bookstore operations and relational database connectivity. This academic project was completed in **2024** and is provided as a Google Colab notebook.
+A menu-driven bookstore management application built using **Python** and **MySQL**, implementing database connectivity, CRUD operations, inventory tracking, sales management, and staff record handling.
 
 ## Features
 
